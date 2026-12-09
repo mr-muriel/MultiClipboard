@@ -132,5 +132,5 @@
 ---
 
 <div align="center">
-<sub>Сделано с заботой о тех, кто копирует много · <a href="https://github.com/mr-muriel/AISpellChecker">AI SpellChecker</a> — проверка текста нейросетью от того же автора</sub>
+<sub>Другие программы автора: <a href="https://github.com/mr-muriel/AISpellChecker">AI SpellChecker</a> — проверка текста нейросетью · <a href="https://github.com/mr-muriel/AutoCopy">AutoCopy</a> — копирование без Ctrl+C</sub>
 </div>
